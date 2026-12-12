@@ -1,0 +1,32 @@
+{
+ "id": "./",
+ "name": "आश्रम हिशोब (नमुना)",
+ "short_name": "आश्रम हिशोब",
+ "lang": "mr",
+ "description": "आश्रमाच्या डिजिटल हिशोबाचा नमुना. सर्व आकडे काल्पनिक आहेत.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#fbd9c3",
+ "theme_color": "#2b2a4c",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

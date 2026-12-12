@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>आश्रम हिशोब नमुना</title>
+<meta name="claude:search" content="Clickable Marathi sample of a bookkeeping app for an ashram. A visitor picks one of four roles: unit staff on a phone, accountant, administrator or trustee, then records expenses, approves them and sees the cash book and ledger fill in. Pastel colours, one per unit, with folk-style line drawings. Also: accounting app prototype, expense tracker mock-up.">
+<meta name="theme-color" content="#2b2a4c">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="आश्रम हिशोब">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Mukta:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#2b2a4c;--soft:#5d5b7d;--line:#dcd9e8;--in:#b9e4c4;--out:#fcc9b3;--yes:#176b43;--no:#a5321c;--c:#bfe0f5;--head:"Baloo 2","Noto Sans Devanagari","Nirmala UI",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 Mukta,"Noto Sans Devanagari","Nirmala UI",sans-serif;display:flex;flex-direction:column;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.n{font-family:var(--head)}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.1;font-weight:700}
+h2{font-size:28px;line-height:1.2;font-weight:700}
+h3{font-size:19px;font-weight:700}
+.n{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+small,.s{font-size:15px;color:var(--soft)}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+svg.i{width:28px;height:28px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+svg.i .f{fill:#fff}
+#demo{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 16px;min-height:44px;font-size:14px;background:var(--ink);color:#fff;flex:none}
+#demo button{min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+#app{flex:1;display:flex;flex-direction:column}
+.b{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:8px 22px;border-radius:27px;background:var(--ink);color:#fff;font:600 19px/1.2 var(--head);width:100%}
+.b.w{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.b.y{background:var(--yes)}
+.b:disabled{opacity:.3;cursor:default}
+.b svg.i{width:24px;height:24px}.b:not(.w) svg.i .f{fill:none}
+/* start */
+.start{flex:1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.pic{background:#fbd9c3;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.pic div{padding:clamp(22px,5vw,64px) clamp(20px,5vw,64px) 0}
+.pic p{font-size:20px;margin-top:8px;max-width:24em}
+.pic svg{display:block;width:100%}
+.pic svg{overflow:visible}@media(min-width:760px){.pic h1{font-size:clamp(44px,6vw,84px)}.pic p{font-size:22px}.pic .sun{transform:translate(-16px,-34px);r:40px}}
+.who{display:grid;grid-template-rows:repeat(4,1fr)}
+.who button{display:flex;align-items:center;gap:18px;text-align:left;padding:16px clamp(18px,3vw,44px);transition:padding .2s}
+.who button:hover{padding-left:calc(clamp(18px,3vw,44px) + 10px)}
+.who svg.i{width:46px;height:46px;stroke-width:1.3}
+.who b{display:block;font:700 24px/1.2 var(--head)}
+.who span span{font-size:16px}
+.who .go{margin-left:auto;width:26px;height:26px}
+.pic .ins{display:inline-flex;width:auto;margin-top:18px;min-height:50px;font-size:18px}
+dialog{border:0;border-radius:28px;padding:26px 22px;max-width:min(420px,calc(100vw - 32px));color:var(--ink)}dialog::backdrop{background:#2b2a4caa}
+dialog ol{padding-left:24px;margin:6px 0 18px}dialog li{margin:6px 0}dialog h3{margin-top:14px}
+/* phone */
+.stage{flex:1;display:flex;justify-content:center;background:var(--c)}
+.ph{width:100%;background:#fff;display:flex;flex-direction:column;position:relative}
+.hd{background:var(--c);padding:16px 20px 0;flex:none}
+.hd .r{display:flex;align-items:center;gap:10px;font:600 18px/1.2 var(--head)}
+.hd .big{font:700 50px/1.15 var(--head);margin-top:2px}
+.hd svg.sc{display:block;width:calc(100% + 40px);margin:-6px -20px 0}
+.bar{background:var(--c);display:flex;align-items:center;gap:12px;padding:10px 14px;flex:none;font:600 20px/1.2 var(--head)}
+.bar button{width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
+.bar .d{margin-left:auto;display:flex;gap:6px}.bar .d i{width:9px;height:9px;border-radius:50%;box-shadow:inset 0 0 0 1.6px var(--ink)}.bar .d i.on{background:var(--ink)}
+.bd{padding:20px;flex:1}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duo button{border-radius:24px;padding:16px;min-height:118px;text-align:left;font:700 23px/1.2 var(--head);display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start}
+.duo button:active,.cats button:active,.keys button:active{transform:scale(.97)}
+.duo svg{width:38px;height:38px}
+.note{border-radius:20px;padding:16px;margin-bottom:14px;background:#fdf0c4}
+.note.bad{background:#fde0d6}
+.note p{margin:2px 0 12px}.note h3 .n{font-weight:700}
+.li{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);width:100%;text-align:left}
+.li:last-child{border:0}
+.ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--c);flex:none}
+.li .m{flex:1}.li .m b{display:block;line-height:1.3}.li .e{text-align:right}.li .e .n{display:block;font-size:19px;line-height:1.3}
+.st{font-size:14px;font-weight:700;white-space:nowrap}.st.p{color:#855800}.st.a{color:var(--yes)}.st.r{color:var(--no)}
+.tabs{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-top:1px solid var(--line);flex:none}
+.tabs button{padding:8px 0 10px;font-size:14px;font-weight:700;display:grid;justify-items:center;gap:2px;color:var(--soft)}
+.tabs .on{color:var(--ink)}.tabs svg{padding:3px 14px;width:56px!important;height:30px!important;border-radius:15px}.tabs .on svg{background:var(--c)}
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px;margin-top:20px}
+.cats button{display:grid;justify-items:center;gap:6px;font-weight:700;font-size:16px;line-height:1.2;align-content:start}
+.cats span{width:78px;height:78px;border-radius:26px;display:grid;place-items:center}
+.cats svg{width:42px;height:42px;stroke-width:1.3}
+.amt{font:700 54px/1.2 var(--head);text-align:center;min-height:66px;margin:14px 0}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:18px}
+.keys button{height:62px;border-radius:20px;background:#f3f1f9;font:600 30px/1 var(--head);display:grid;place-items:center}
+.shot{display:grid;place-items:center;align-content:center;gap:8px;min-height:176px;border-radius:24px;margin:14px 0 18px;background:var(--c);font-weight:700;cursor:pointer;overflow:hidden;position:relative}
+.shot svg{width:60px;height:60px;stroke-width:1.2}.shot img{max-height:230px;max-width:100%;display:block}
+.shot input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.shot:focus-within{outline:3px solid var(--ink)}
+.fl{display:block;font-weight:700;margin-bottom:16px}
+.fl input,.fl select,.sel{display:block;width:100%;min-height:52px;margin-top:4px;border:2px solid var(--line);border-radius:14px;padding:6px 14px;background:#fff;font-weight:500}
+.fl input:focus,.fl select:focus{border-color:var(--ink);outline:0}
+.fin{flex:1;background:var(--in);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 24px;gap:8px}
+.fin .ck{width:108px;height:108px;stroke-width:1.2}
+.fin .n{font-weight:700}.fin div.n{font-size:46px;line-height:1.1}
+.fin .b{margin-top:12px}
+.pin{display:flex;justify-content:center;gap:16px;margin:20px 0 26px}.pin i{width:20px;height:20px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--ink)}.pin .on{background:var(--ink)}
+details{border-bottom:1px solid var(--line)}summary{padding:14px 0;font-weight:700;cursor:pointer}details p{padding-bottom:16px}
+@media(min-width:760px){.stage{padding:26px 0}.ph{width:400px;height:800px;border-radius:44px;border:9px solid var(--ink);overflow:hidden}.ph .sc-y{overflow-y:auto;flex:1;display:flex;flex-direction:column}}
+.sc-y{display:flex;flex-direction:column;flex:1}
+/* office */
+.of{flex:1;display:grid;grid-template-columns:236px minmax(0,1fr)}
+.sd{background:var(--c);padding:24px 14px;display:flex;flex-direction:column}
+.sd h3{font-size:24px;padding:0 12px;line-height:1.1}.sd p{padding:2px 12px 18px;font-size:15px}
+.sd nav{display:grid;gap:4px}
+.sd nav button{display:flex;align-items:center;gap:12px;min-height:48px;padding:4px 14px;border-radius:24px;text-align:left;font-weight:700;font-size:16px;line-height:1.2}
+.sd nav .on{background:#fff}.sd nav svg{width:24px;height:24px}
+.sd em{margin-left:auto;font:700 15px/24px var(--head);min-width:24px;text-align:center;border-radius:12px;background:var(--ink);color:#fff;padding:0 6px}
+.mn{padding:30px clamp(16px,3vw,46px) 60px;max-width:1200px;width:100%}
+.mn>h2{font-size:clamp(27px,3vw,36px);max-width:22em}.mn>.s{margin:6px 0 22px;font-size:16px}
+.mon{display:flex;gap:3px;height:150px;margin-bottom:8px}
+.mon div{padding:12px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+.mon div:first-child{border-radius:24px 0 0 24px}.mon div:last-child{border-radius:0 24px 24px 0}
+.mon b{font-size:15px;line-height:1.2}.mon .n{font-size:21px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th{font-size:15px;font-weight:500;color:var(--soft);text-align:left;padding:10px 12px;border-bottom:2px solid var(--ink);white-space:nowrap}
+td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+th.n,td.n{text-align:right}th.n{font-family:inherit;font-weight:500}td.n{font-size:18px}
+.un{display:flex;align-items:center;gap:12px;font-weight:700;line-height:1.25}
+.un .ic{width:40px;height:40px}.un .ic svg{width:24px;height:24px}
+.chk{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px;align-items:start}
+.lst{display:grid;gap:4px}
+.lst button{display:flex;align-items:center;gap:12px;text-align:left;padding:10px 12px;border-radius:20px;line-height:1.3}
+.lst button.on{background:#f3f1f9}.lst .n{margin-left:auto;font-size:18px}.lst b{display:block}
+.det{background:var(--c);border-radius:28px;padding:26px;display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:28px}
+.det h3{font-size:26px;line-height:1.2}.det .n.x{font-size:46px;font-weight:700;line-height:1.2;display:block}
+.det .acts{display:grid;gap:10px;margin-top:20px;max-width:300px}
+.bill{background:#fff;padding:18px 16px 30px;font-size:14px;transform:rotate(-1.6deg);align-self:start;--z:12px;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/var(--z) 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/var(--z) 100%}
+.bill h3{text-align:center;border-bottom:1px dashed var(--ink);padding-bottom:6px;margin-bottom:8px}
+.bill div{display:flex;justify-content:space-between;gap:8px;padding:3px 0}.bill .tt{border-top:1px dashed var(--ink);margin-top:26px;padding-top:8px;font-weight:700;font-size:17px}
+.det img{width:100%;border-radius:14px}.nob{border:2px dashed var(--ink);border-radius:18px;min-height:180px;display:grid;place-items:center;font-weight:700;text-align:center}
+.mt{text-align:center;padding:50px 20px;background:var(--in);border-radius:28px}.mt svg{width:72px;height:72px}
+.book{display:grid;grid-template-columns:1fr 1fr;margin-top:18px;border:2px solid var(--ink);border-radius:8px;overflow:hidden}
+.pg{display:flex;flex-direction:column}.pg+.pg{border-left:2px solid var(--ink);box-shadow:inset 14px 0 14px -14px #2b2a4c55}
+.pg h3{padding:9px 14px;font-size:21px}.pg th{border-bottom-width:1px;padding:6px 10px}.pg td{padding:8px 10px;line-height:1.3}
+.pg .ft{margin-top:auto;display:flex;justify-content:space-between;padding:10px 12px;border-top:2px solid var(--ink);font-weight:700}.ft .n{font-size:21px;font-weight:700}
+.top{display:flex;gap:14px;flex-wrap:wrap}.top .sel{width:auto;min-width:280px;max-width:100%}
+form{max-width:460px}
+#t{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:13px 24px;border-radius:26px;font-weight:700;opacity:0;pointer-events:none;transition:.2s;width:max-content;max-width:min(88vw,360px);text-align:center}
+#t.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:980px){.det{grid-template-columns:1fr}.chk{grid-template-columns:minmax(0,240px) minmax(0,1fr)}}
+@media(max-width:759px){
+.start{grid-template-columns:1fr;grid-template-rows:auto 1fr}.who button{min-height:92px}.pic p{font-size:18px}
+.of{display:block}.sd{padding:14px 0 0}.sd h3,.sd p{padding-left:16px}.sd p{padding-bottom:8px}.sd nav{display:flex;overflow-x:auto;padding:0 10px 12px}.sd nav button{flex:none}
+.mn{padding-top:22px}.chk,.book{grid-template-columns:1fr}.pg+.pg{border-left:0;border-top:2px solid var(--ink);box-shadow:none}
+.mon{height:104px}.mon div+div>*{display:none}.sd nav{scrollbar-width:none}.sd nav::-webkit-scrollbar{display:none}.mon div{padding:8px}.mon b{font-size:13px}.mon .n{font-size:16px}
+td,th{padding-left:6px;padding-right:6px}.hm{display:none}.un .ic{width:34px;height:34px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="demo"><span>नमुना. सर्व आकडे काल्पनिक आहेत.</span><button data-a="home">सुरुवातीला जा</button></div>
+<div id="app"></div>
+<dialog id="how" aria-labelledby="howt"><h2 id="howt">फोनवर ॲप ठेवा</h2><h3>अँड्रॉइड (Chrome)</h3><ol><li>वर उजवीकडे तीन ठिपके दाबा.</li><li>"Install app" किंवा "Add to Home screen" निवडा.</li><li>"Install" दाबा.</li></ol><h3>आयफोन (Safari)</h3><ol><li>शेअर बटण दाबा (चौकोन आणि वर जाणारा बाण).</li><li>"Add to Home Screen" निवडा.</li><li>"Add" दाबा.</li></ol><button class="b" data-a="close">ठीक आहे</button></dialog>
+<div id="t" role="status"></div>
+<script>
+{
+const IC={
+veg:'<path class="f" d="M14.500 9.500c1.800 1.800 1.200 3.900-.8 5.600L5 20.500c-.8.500-1.900-.6-1.400-1.400L9 10.300c1.600-2.100 3.700-2.600 5.500-.8z"/><path d="M14.500 9.500c0-3 1-5 3-6M14.500 9.500c3 0 5-1 6-3M14.500 9.500l5-5M8.500 12.500l2 2M7 16l1.500 1.500"/>',
+sack:'<path class="f" d="M8 7c-3 3-4 6-4 9 0 3 2 5 8 5s8-2 8-5c0-3-1-6-4-9z"/><path d="M8 7L7 3c3 1.300 7 1.300 10 0l-1 4M8 7h8M12 11v7M12 13.500l-2-1.500M12 13.500l2-1.500M12 16.500L10 15M12 16.500l2-1.500"/>',
+gas:'<rect class="f" x="5" y="8" width="14" height="12" rx="4"/><path d="M9 8V5h6v3M5.500 14h13M8 20v1.500M16 20v1.500M12 5V3"/>',
+bus:'<rect class="f" x="3" y="5" width="18" height="12" rx="2.500"/><path d="M3 11h18M9 5v6M15 5v6"/><circle class="f" cx="7.500" cy="17.500" r="2"/><circle class="f" cx="16.500" cy="17.500" r="2"/>',
+fuel:'<path class="f" d="M4 21V5a2 2 0 012-2h6a2 2 0 012 2v16z"/><path d="M3 21h12M6.500 6.500h5V10h-5zM14 12h2.500v5a1.700 1.700 0 003.500 0V8l-3-3"/>',
+bulb:'<path class="f" d="M8.500 18v-2.500c-2-1.500-3-3.500-3-6a6.500 6.500 0 0113 0c0 2.500-1 4.500-3 6V18z"/><path d="M9.500 21h5M12 18v-6l-2-2M12 12l2-2"/>',
+fix:'<path class="f" d="M14.500 3.500a5 5 0 00-4.300 7l-6.700 6.700a2.300 2.300 0 003.300 3.300l6.700-6.700a5 5 0 006.500-6.300l-3 3-3-.5-.5-3 3-3a5 5 0 00-2-.5z"/>',
+work:'<path class="f" d="M5 15a7 7 0 0114 0z"/><path d="M3 15h18v2.500H3zM10 12V5h4v7"/>',
+med:'<rect class="f" x="5" y="8" width="14" height="13" rx="2.500"/><path d="M7 4h10v4H7zM12 11.500v6M9 14.500h6"/>',
+book:'<path class="f" d="M12 6c-2-1.600-5-2-9-2v14c4 0 7 .4 9 2 2-1.600 5-2 9-2V4c-4 0-7 .4-9 2z"/><path d="M12 6v14M6 8.500l3 .5M6 12l3 .5M18 8.500l-3 .5M18 12l-3 .5"/>',
+broom:'<path class="f" d="M7 13h10l2 8H5z"/><path d="M12 3v10M9 17v4M12 17v4M15 17v4"/>',
+box:'<path class="f" d="M3.500 8L12 3.500 20.500 8v8.500L12 21l-8.500-4.500z"/><path d="M3.500 8l8.500 4.500L20.500 8M12 12.500V21"/>',
+milk:'<path class="f" d="M7 8h10l1.500 4v7a2 2 0 01-2 2h-9a2 2 0 01-2-2v-7z"/><path d="M8 4.500h8V8H8zM5.500 13h13"/>',
+rs:'<circle class="f" cx="12" cy="12" r="9"/><path d="M8.500 7.500h7M8.500 10.500h7M8.500 7.500c6 0 6 5.500 0 5.500l5.500 4.500"/>',
+heart:'<path class="f" d="M12 20s-8-4.800-8-10.500A4.500 4.500 0 0112 7a4.500 4.500 0 018 2.500C20 15.200 12 20 12 20z"/>',
+cam:'<path class="f" d="M4 7.500h3.500L9 5h6l1.500 2.500H20A1.500 1.500 0 0121.500 9v9a1.500 1.500 0 01-1.500 1.500H4A1.500 1.500 0 012.500 18V9A1.500 1.500 0 014 7.500z"/><circle cx="12" cy="13.200" r="3.700"/>',
+house:'<path class="f" d="M5 10v10.500h14V10"/><path d="M2.500 11.500L12 3.500l9.500 8M10 20.500V14h4v6.500"/>',
+wheat:'<path d="M12 21V8"/><path class="f" d="M12 8c-2-1.500-2-3.500 0-5.500 2 2 2 4 0 5.500zM12 12.500c-3 .3-4.500-1-5-3.500 2.800-.2 4.600 1 5 3.500zM12 12.500c3 .3 4.500-1 5-3.500-2.800-.2-4.600 1-5 3.500zM12 17.500c-3 .3-4.500-1-5-3.500 2.800-.2 4.600 1 5 3.500zM12 17.500c3 .3 4.500-1 5-3.500-2.800-.2-4.600 1-5 3.500z"/>',
+list:'<rect class="f" x="4.500" y="3" width="15" height="18" rx="2.500"/><path d="M8.500 8h7M8.500 12h7M8.500 16h4"/>',
+help:'<circle class="f" cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 115 0c0 2-2.500 2-2.500 4M12 16.800v.1"/>',
+ok:'<circle class="f" cx="12" cy="12" r="9.500"/><path d="M7.500 12.500l3 3 6-6.500"/>',
+tick:'<path d="M5 12.500l4.500 4.500L19 7"/>',back:'<path d="M15 5l-7 7 7 7"/>',go:'<path d="M9 5l7 7-7 7"/>',
+down:'<circle class="f" cx="12" cy="12" r="9.500"/><path d="M12 7v10M8 13l4 4 4-4"/>',up:'<circle class="f" cx="12" cy="12" r="9.500"/><path d="M12 17V7M8 11l4-4 4 4"/>',
+del:'<path d="M9 6h11v12H9l-6-6zM12.500 10l4 4M16.500 10l-4 4"/>',
+phone:'<rect class="f" x="6.500" y="2.500" width="11" height="19" rx="2.500"/><path d="M10.500 18.500h3"/>',
+desk:'<rect class="f" x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/>',
+key:'<circle class="f" cx="8" cy="12" r="4.500"/><path d="M12.500 12H21v3.500M17.500 12v2.500"/>',
+eye:'<path class="f" d="M2.500 12c2.500-4.500 5.700-6.500 9.500-6.500s7 2 9.500 6.500c-2.500 4.500-5.700 6.500-9.500 6.500s-7-2-9.500-6.500z"/><circle cx="12" cy="12" r="3"/>',
+give:'<path class="f" d="M3 7h13v10H3z"/><circle cx="9.500" cy="12" r="2.200"/><path d="M18 9l3 3-3 3"/>',
+pen:'<path class="f" d="M4 20l1-4.500L16 4.500l3.500 3.500L8.500 19z"/><path d="M13.500 7l3.500 3.500"/>'};
+const ic=k=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>`;
+// folk-style scene: people of two triangles, huts, tree, cow
+const man=(x,y,k=1,up)=>`<g transform="translate(${x} ${y}) scale(${k})"><circle cy="-33" r="3.600" fill="currentColor"/><path fill="currentColor" d="M-7-28H7L0-15zM0-16L6-4H-6z"/><path d="M-3-4L-5 5M3-4L6 5M-7-28L-14-${up?36:20}M7-28L14-${up?36:20}"/></g>`;
+const hut=(x,y,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})"><path fill="#fff" d="M-22 0V-24H22V0z"/><path fill="#fff" d="M-30-22L0-48 30-22z"/><path d="M-20-26L-4-44M-10-24L2-42M0-24L8-38M10-24L16-32M-5 0V-14H6V0M-17-8h7M-17-14h7M11-8h7M11-14h7"/></g>`;
+const tree=(x,y,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})"><path d="M0 0C-1-18 1-24 0-58M0-20C-10-28-16-34-20-44M0-26C9-34 15-38 20-50M0-38C-6-46-9-52-10-62M0-42C5-50 8-56 9-66"/>${[[-20,-44],[20,-50],[-10,-62],[9,-66],[0,-58],[-13,-35],[12,-38]].map(p=>[-70,-35,0,35,70].map(a=>`<path transform="translate(${p}) rotate(${a})" d="M0 0q2.500-5 0-9q-2.500 4 0 9z" fill="#b9e4c4"/>`).join('')).join('')}</g>`;
+const cow=(x,y,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})"><path fill="currentColor" d="M-18-22L0-15-18-9zM18-22L0-15 18-9zM18-22l10-3 1 8-8 1z"/><path d="M-16-10L-18 5M-11-12L-11 5M12-12L11 5M17-10L19 5M-18-21Q-25-14-23-4M24-25Q22-33 27-35M28-25Q31-32 35-32"/></g>`;
+const scene=big=>big?`<svg viewBox="0 0 440 210" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linecap="round"><circle class="sun" cx="352" cy="46" r="26" fill="#fdf0c4" stroke="none"/><path d="M0 128Q90 74 190 118T440 92V210H0z" fill="#d7cdf4" stroke="none"/><path d="M0 160Q120 122 250 150T440 138V210H0z" fill="#c9e9c2" stroke="none"/><path d="M0 192Q160 172 440 186V210H0z" fill="#f8e39b" stroke="none"/>${hut(62,160,1.2)+hut(130,152,.8)+tree(216,164,1.35)+cow(395,166,.95)}${[262,290,318,346].map((x,i)=>man(x,178-i%2*3,1,1)).join('')}${man(26,188,1.05)+man(172,184,.8)}</svg>`
+:`<svg class="sc" viewBox="0 0 400 70" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.200" stroke-linecap="round"><path d="M0 48Q120 28 230 44T400 38V70H0z" fill="#fff" fill-opacity=".55" stroke="none"/>${hut(216,52,.62)+tree(262,54,.68)+cow(362,54,.55)+[290,306,322].map(x=>man(x,57,.56,1)).join('')}<path d="M0 62Q200 54 400 62V71H0z" fill="#fff" stroke="none"/></svg>`;
+
+const UN=[['मुलांचे छात्रालय, टाकळी','#bfe0f5','house'],['कन्या छात्रालय, टाकळी','#f8c9d8','house'],['नागपूर छात्रालय','#d7cdf4','house'],['देवरी छात्रालय','#fbd0b4','house'],['बुनियादी विद्यामंदीर','#f8e39b','book'],['शेती विभाग','#c9e9c2','wheat'],['गौशाळा','#ead8c0','milk'],['दवाखाना','#b5e5de','med']],MAIN=['मुख्य कार्यालय','#dcdff0','rs'],U=u=>u<0?MAIN:UN[u];
+const OUT=[['veg','भाजीपाला','#c9e9c2'],['sack','किराणा, धान्य','#f8e39b'],['gas','गॅस','#f8c9d8'],['bus','प्रवास','#bfe0f5'],['fuel','पेट्रोल','#fbd0b4'],['bulb','वीज बिल','#fdf0c4'],['fix','दुरुस्ती','#d7cdf4'],['work','मजुरी','#fbd0b4'],['med','औषध','#b5e5de'],['book','शालेय साहित्य','#bfe0f5'],['broom','साफसफाई','#ead8c0'],['box','इतर','#dcdff0']];
+const INN=[['milk','दूध विक्री','#ead8c0'],['veg','भाजीपाला विक्री','#c9e9c2'],['rs','शुल्क','#f8e39b'],['heart','देणगी','#f8c9d8'],['box','इतर जमा','#dcdff0']];
+const MIN=['देणगी','घरभाडे','अनुदान','व्याज','इतर जमा'],MOUT=['कर्मचारी मानधन','मकान टॅक्स','मकान रिपेरी','साधन सामुग्री','वीज बिल','प्रवास','इतर'];
+const cat=c=>[...OUT,...INN].find(x=>x[1]===c)||['rs',c,'#dcdff0'],TODAY='५ एप्रिल',WHY=['फोटो स्पष्ट नाही','रक्कम जुळत नाही','प्रकार चुकला आहे'];
+const n=x=>new Intl.NumberFormat('mr-IN-u-nu-deva').format(x),rs=x=>'₹'+n(x),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// entries: u unit (-1 main office), io i/o, st p pending, a approved, r returned
+let id=0;const E=[],T=[],vn={},OPEN=[8000,6500,12000,4000,3000,2500,1800,1500],MOPEN=125000;
+const add=(u,io,c,amt,note,d,st,x)=>{const k=u+io;vn[k]=(vn[k]||0)+1;const e={id:++id,u,io,cat:c,amt,note,d,st,v:vn[k],...x};E.push(e);return e};
+const give=(u,amt,d,ok)=>{T.push({id:++id,u,amt,d,ok});add(-1,'o','अनामत: '+UN[u][0],amt,'',d,'a',{tr:1})};
+add(-1,'i','देणगी',15000,'','१ एप्रिल','a');add(-1,'i','घरभाडे',3200,'','१ एप्रिल','a');
+give(0,20000,'१ एप्रिल',1);give(1,18000,'१ एप्रिल',1);give(2,15000,'२ एप्रिल',1);give(6,5000,'२ एप्रिल',1);
+add(-1,'o','कर्मचारी मानधन',7000,'मार्च महिना','३ एप्रिल','a');add(-1,'o','मकान रिपेरी',4500,'नळ दुरुस्ती, चेकने','४ एप्रिल','p',{nob:1});give(0,10000,'५ एप्रिल',0);
+add(0,'o','किराणा, धान्य',5620,'तांदूळ, डाळ','२ एप्रिल','a');add(0,'o','गॅस',1000,'१ सिलेंडर','३ एप्रिल','a');add(0,'o','भाजीपाला',850,'आठवडी बाजार','४ एप्रिल','p');add(0,'o','प्रवास',300,'टाकळी ते नागपूर','४ एप्रिल','r',{why:WHY[0]});
+add(0,'o','भाजीपाला',780,'आठवडी बाजार','१ एप्रिल','a');add(2,'o','भाजीपाला',1240,'','२ एप्रिल','a');add(1,'o','भाजीपाला',860,'पालेभाजी, बटाटे','३ एप्रिल','a');add(6,'i','दूध विक्री',1950,'आठवड्याचे दूध','२ एप्रिल','a');add(1,'o','औषध',450,'ताप औषध','३ एप्रिल','a');add(1,'o','भाजीपाला',920,'','४ एप्रिल','p');add(6,'i','दूध विक्री',2100,'आठवड्याचे दूध','४ एप्रिल','p');add(2,'o','वीज बिल',3150,'मार्च महिना','३ एप्रिल','a');
+const sum=a=>a.reduce((t,e)=>t+e.amt,0),of=(u,io,f)=>E.filter(e=>e.u===u&&e.io===io&&f(e)),got=u=>sum(T.filter(t=>t.u===u&&t.ok)),live=e=>e.st!=='r',ap=e=>e.st==='a';
+const bal=(u,f=live)=>(u<0?MOPEN:OPEN[u]+got(u))+sum(of(u,'i',f))-sum(of(u,'o',f));
+const ST={p:'<span class="st p">तपासणी बाकी</span>',a:'<span class="st a">तपासले</span>',r:'<span class="st r">परत आली</span>'};
+let S={role:null,page:'',u:0},W={};
+const app=document.getElementById('app'),tb=document.getElementById('t');let tm;
+const toast=x=>{tb.textContent=x;tb.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>tb.classList.remove('on'),2600)};
+const btn=(a,t,c='',v='',d='')=>`<button class="b ${c}" data-a="${a}" data-v="${v}" ${d}>${t}</button>`;
+const keys=()=>`<div class="keys">${[1,2,3,4,5,6,7,8,9,'00',0].map(k=>`<button data-a="key" data-v="${k}">${k==='00'?'००':n(k)}</button>`).join('')}<button data-a="key" data-v="x" aria-label="शेवटचा अंक पुसा">${ic('del')}</button></div>`;
+
+const ROLE={unit:['विभाग कर्मचारी','मोबाईलवर रोजचा खर्च लिहितात','#bfe0f5','phone'],acc:['लेखापाल','ऑफिसमध्ये बिले तपासतात','#d7cdf4','desk'],admin:['प्रशासक','मंजुरी देतात, वापरकर्ते ठरवतात','#f8e39b','key'],trust:['विश्वस्त','सर्व हिशोब पाहतात','#c9e9c2','eye']};
+// install: only on the hosted copy, which carries the manifest
+let ask=null;const hosted=!!document.querySelector('link[rel=manifest]'),canInstall=()=>hosted&&!matchMedia('(display-mode: standalone)').matches&&!navigator.standalone;
+const start=()=>`<div class="start"><div class="pic"><div><h1>आश्रम हिशोब</h1><p>कोणाचा भाग पाहायचा आहे? वरून सुरुवात केल्यास संपूर्ण प्रवास दिसेल.</p>${canInstall()?btn("install",ic("down")+"फोनवर ॲप ठेवा","ins"):""}</div>${scene(1)}</div><div class="who">${Object.entries(ROLE).map(([k,r])=>`<button data-a="role" data-v="${k}" style="background:${r[2]}">${ic(r[3])}<span><b>${r[0]}</b><span>${r[1]}</span></span><svg class="i go" viewBox="0 0 24 24" aria-hidden="true">${IC.go}</svg></button>`).join('')}</div></div>`;
+
+const row=e=>{const c=cat(e.cat);return `<div class="li"><span class="ic" style="--c:${c[2]}">${ic(c[0])}</span><span class="m"><b>${esc(e.cat)}</b><small>${e.d}${e.note?', '+esc(e.note):''}</small></span><span class="e"><span class="n">${e.io==='i'?'+':'−'}${rs(e.amt)}</span>${ST[e.st]}</span></div>`};
+function phone(){const u=S.u,P=S.page,bar=(t,b,k)=>`<div class="bar">${b?`<button data-a="${b}" aria-label="मागे">${ic('back')}</button>`:''}<span>${t}</span>${k?`<span class="d" role="img" aria-label="पायरी ${n(k)} पैकी ३">${[1,2,3].map(i=>`<i class="${i<=k?'on':''}"></i>`).join('')}</span>`:''}</div>`;let h;
+if(P==='pin')h=`<div class="hd"><div class="r">आश्रम हिशोब</div><h2 style="margin:14px 0 4px">तुमचा पिन टाका</h2><p>नमुन्यासाठी कोणतेही चार अंक चालतील.</p>${scene()}</div><div class="bd"><div class="pin" role="img" aria-label="${n(W.pin.length)} अंक टाकले">${[0,1,2,3].map(i=>`<i class="${i<W.pin.length?'on':''}"></i>`).join('')}</div>${keys()}</div>`;
+else if(P==='cat')h=bar(W.io==='o'?'पैसे कशासाठी दिले?':'पैसे कशाचे आले?','uhome',1)+`<div class="bd"><div class="cats">${(W.io==='o'?OUT:INN).map((c,i)=>`<button data-a="cat" data-v="${i}"><span style="background:${c[2]}">${ic(c[0])}</span>${c[1]}</button>`).join('')}</div></div>`;
+else if(P==='amt')h=bar(W.cat,'tocat',2)+`<div class="bd"><h2 style="text-align:center">किती रुपये?</h2><div class="amt">${W.amt?rs(+W.amt):'<span style="opacity:.3">₹०</span>'}</div>${keys()}${btn('amtok','पुढे','','',+W.amt?'':'disabled')}</div>`;
+else if(P==='photo')h=bar(`${esc(W.cat)}, ${rs(+W.amt)}`,'toamt',3)+`<div class="bd"><h2>${W.io==='o'?'बिलाचा':'पावतीचा'} फोटो काढा</h2><label class="shot">${W.img?`<img src="${W.img}" alt="काढलेला फोटो">`:ic('cam')+'<span>इथे दाबा</span>'}<input type="file" accept="image/*" id="file" aria-label="फोटो निवडा"></label><label class="fl">थोडी माहिती <small>(नसेल तरी चालेल)</small><input id="note" value="${esc(W.note)}" maxlength="80" placeholder="उदा. आठवडी बाजार"></label><p class="s" style="margin:-8px 0 18px">लिहायचे नसेल तर कीबोर्डवरील माईक दाबून बोला.</p>${btn('save',W.img?'जतन करा':'फोटोशिवाय जतन करा','y')}</div>`;
+else if(P==='done')h=`<div class="fin"><svg class="i ck" viewBox="0 0 24 24" aria-hidden="true">${IC.ok}</svg><h2>नोंद झाली</h2><div class="n">${rs(+W.amt)}</div><p>${esc(W.cat)}, नोंद क्रमांक ${n(W.v)}</p><p>आता शिल्लक <b class="n">${rs(bal(u))}</b></p>${btn('uhome','ठीक आहे')}${btn('toacc','लेखापालांना कशी दिसते ते पाहा','w')}</div>`;
+else{const tr=T.filter(t=>t.u===u&&!t.ok),rj=E.filter(e=>e.u===u&&e.st==='r'),L=E.filter(e=>e.u===u&&live(e)).reverse();
+h=P==='list'?bar('सर्व नोंदी')+`<div class="bd" style="padding-top:8px">${E.filter(e=>e.u===u).reverse().map(row).join('')}</div>`:P==='help'?bar('मदत')+`<div class="bd" style="padding-top:8px">${[['नोंद चुकली तर?','लेखापालांना सांगा. ते नोंद परत पाठवतील आणि तुम्ही ती दुरुस्त करू शकाल.'],['बिल मिळाले नसेल तर?','फोटोशिवाय जतन करा आणि माहितीत कारण लिहा.'],['इंटरनेट नसेल तर?','नोंद फोनमध्येच राहील. इंटरनेट आल्यावर ती आपोआप जाईल. (ही सोय प्रत्यक्ष ॲपमध्ये असेल.)'],['फोन हरवला तर?','प्रशासकांना लगेच कळवा. ते तुमचे खाते बंद करतील. हिशोब सुरक्षित राहील.']].map((q,i)=>`<details ${i?'':'open'}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('')}</div>`
+:`<div class="hd"><div class="r">${ic(U(u)[2])}${U(u)[0]}</div><p style="margin-top:14px">हातातील शिल्लक</p><div class="big">${rs(bal(u))}</div>${scene()}</div><div class="bd" style="padding-top:10px">${tr.map(t=>`<div class="note"><h3>मुख्य कार्यालयाने <span class="n">${rs(t.amt)}</span> दिले</h3><p>पैसे हातात मिळाले का?</p>${btn('recv',ic('tick')+'हो, मिळाले','y',t.id)}</div>`).join('')}<div class="duo"><button data-a="new" data-v="i" style="background:var(--in)">${ic('down')}पैसे आले</button><button data-a="new" data-v="o" style="background:var(--out)">${ic('up')}पैसे दिले</button></div>${rj.map(e=>`<div class="note bad" style="margin:14px 0 0"><h3>${esc(e.cat)}, <span class="n">${rs(e.amt)}</span> परत आली</h3><p>${esc(e.why)}</p>${btn('fix','दुरुस्त करा','',e.id)}</div>`).join('')}<h3 style="margin-top:22px">नुकत्याच केलेल्या नोंदी</h3>${L.slice(0,3).map(row).join('')}</div>`;
+h+=`<div class="tabs">${[['home','house','मुख्य'],['list','list','नोंदी'],['help','help','मदत']].map(t=>`<button data-a="tab" data-v="${t[0]}" class="${P===t[0]?'on':''}">${ic(t[1])}${t[2]}</button>`).join('')}</div>`}
+return `<div class="stage" style="--c:${U(u)[1]}"><div class="ph"><div class="sc-y">${h}</div></div></div>`}
+
+const PG={dash:['rs','आजची स्थिती'],check:['ok','बिले तपासा'],give:['give','विभागाला पैसे द्या'],entry:['pen','कार्यालयाची नोंद'],book:['book','रोकड बुक'],ledger:['list','खाते (लेजर)'],users:['key','कोणाला काय दिसते']},MENU={acc:['dash','check','give','entry','book','ledger'],admin:['dash','check','book','ledger','users'],trust:['dash','book','ledger']};
+const queue=()=>E.filter(e=>e.st==='p'&&(S.role==='admin'?e.u<0:S.role==='acc'&&e.u>=0));
+const opt=(a,s)=>a.map(([v,t])=>`<option value="${esc(v)}" ${String(v)===String(s)?'selected':''}>${esc(t)}</option>`).join('');
+const chip=u=>`<span class="un"><span class="ic" style="--c:${U(u)[1]}">${ic(U(u)[2])}</span>${U(u)[0]}</span>`;
+const bill=e=>e.img?`<img src="${e.img}" alt="बिलाचा फोटो">`:e.nob?'<div class="nob">बिलाचा फोटो<br>जोडलेला नाही</div>':`<div class="bill"><h3>${e.io==='i'?'पावती':'बिल'}</h3><div><span>तारीख</span><span>${e.d}</span></div><div><span>${esc(e.note||e.cat)}</span><span>${n(e.amt)}</span></div><div class="tt"><span>एकूण</span><span>${rs(e.amt)}</span></div></div>`;
+function office(){const P=S.page,r=ROLE[S.role];let b='';
+if(P==='dash'){const m=bal(-1,ap),un=UN.map((_,u)=>bal(u,ap)),t=un.reduce((a,c)=>a+c,0),all=m+t,way=sum(T.filter(x=>!x.ok)),seg=[[-1,m],...un.map((x,u)=>[u,x])];
+b=`<h2>आश्रमाकडे एकूण <span class="n">${rs(all)}</span> शिल्लक, त्यातील <span class="n">${rs(t)}</span> विभागांकडे</h2><p class="s">${TODAY} २०२७, तपासलेल्या नोंदींनुसार.${way?` याशिवाय ${rs(way)} दिले आहेत, पण विभागाने मिळाल्याचे अजून सांगितलेले नाही.`:''}</p><div class="mon">${seg.map(([u,x])=>`<div style="background:${U(u)[1]};flex:${x}" title="${U(u)[0]} ${rs(x)}">${x/all>.13?`<b>${U(u)[0]}</b><span class="n">${rs(x)}</span>`:''}</div>`).join('')}</div><div class="scroll"><table><tr><th>विभाग</th><th class="n hm">मिळालेली अनामत</th><th class="n">खर्च</th><th class="n">शिल्लक</th><th class="n">तपासणी बाकी</th></tr>${UN.map((_,u)=>{const w=E.filter(e=>e.u===u&&e.st==='p').length;return `<tr><td>${chip(u)}</td><td class="n hm">${n(got(u))}</td><td class="n">${n(sum(of(u,'o',ap)))}</td><td class="n">${n(un[u])}</td><td class="n">${w?n(w):'–'}</td></tr>`}).join('')}</table></div>`}
+if(P==='check'){const q=queue(),e=q.find(x=>x.id==W.q)||q[0];b=`<h2>${q.length?`${n(q.length)} नोंदी तपासायच्या आहेत`:'सर्व नोंदी तपासून झाल्या'}</h2><p class="s">${S.role==='admin'?'लेखापालांनी केलेल्या मुख्य कार्यालयाच्या नोंदी':'बिल आणि रक्कम जुळत असेल तर मंजूर करा'}</p>`+(e?`<div class="chk"><div class="lst">${q.map(x=>`<button data-a="pickq" data-v="${x.id}" class="${x===e?'on':''}"><span class="ic" style="--c:${U(x.u)[1]}">${ic(x.u<0?'rs':cat(x.cat)[0])}</span><span><b>${esc(x.cat)}</b><small>${U(x.u)[0]}</small></span><span class="n">${rs(x.amt)}</span></button>`).join('')}</div><div class="det" style="--c:${U(e.u)[1]}">${bill(e)}<div><p>${U(e.u)[0]}, ${e.d}</p><h3>${esc(e.cat)} ${e.io==='i'?'(जमा)':''}</h3><span class="n x">${rs(e.amt)}</span><p>${esc(e.note)}</p><div class="acts">${W.ret?`<b>परत का पाठवायची?</b>${WHY.map((w,i)=>btn('back',w,'w',i)).join('')}`:btn('ok',ic('tick')+'मंजूर','y',e.id)+(e.u>=0?btn('ret','परत पाठवा','w'):'')}</div></div></div></div>`:`<div class="mt">${ic('ok')}<h3>आता रोकड बुक पाहा</h3><p>मंजूर नोंदी तिथे आपोआप आल्या आहेत.</p><div style="max-width:260px;margin:16px auto 0">${btn('page','रोकड बुक उघडा','','book')}</div></div>`)}
+if(P==='give')b=`<h2>विभागाला पैसे द्या</h2><p class="s">एकदाच लिहा. मुख्य कार्यालय आणि विभाग, दोघांच्या रोकड बुकात नोंद होईल.</p><form data-f="give"><label class="fl">विभाग<select name="u" id="fu">${opt(UN.map((x,i)=>[i,x[0]]),0)}</select></label><label class="fl">रक्कम (रुपये)<input type="number" name="amt" id="fa" min="1" step="1" required inputmode="numeric"></label><button class="b">अनामत दिली, नोंद करा</button></form>`;
+if(P==='entry'){W.io=W.io||'o';b=`<h2>मुख्य कार्यालयाची नोंद</h2><p class="s">प्रशासकांनी मंजूर केल्यावर ती रोकड बुकात येईल.</p><form data-f="entry"><label class="fl">पैसे आले की दिले?<select name="io" id="io">${opt([['o','पैसे दिले (नावे)'],['i','पैसे आले (जमा)']],W.io)}</select></label><label class="fl">खाते<select name="cat" id="fc">${opt((W.io==='o'?MOUT:MIN).map(x=>[x,x]))}</select></label><label class="fl">रक्कम (रुपये)<input type="number" name="amt" id="fa" min="1" step="1" required inputmode="numeric"></label><label class="fl">कसे?<select name="mode" id="fm">${opt(['रोख','चेक','यूपीआय','बँक'].map(x=>[x,x]))}</select></label><label class="fl">विवरण<input name="note" id="fn" maxlength="80"></label><button class="b">जतन करा</button></form>`}
+if(P==='book'){const u=W.b??-1,f=e=>[e.d,e.v,e.cat,e.amt,e.note],R=[...(u<0?[]:T.filter(t=>t.u===u&&t.ok).map(t=>[t.d,0,'अनामत मिळाली',t.amt,''])),...of(u,'i',ap).map(f)],O=of(u,'o',ap).map(f),op=u<0?MOPEN:OPEN[u],c=bal(u,ap),tot=a=>a.reduce((t,x)=>t+x[3],0),w=E.filter(e=>e.u===u&&e.st==='p').length;
+const pg=(t,bg,L,x,top)=>{const o=`<tr><td colspan="3"><b>${x[0]}</b></td><td class="n">${n(x[1])}</td></tr>`;return `<div class="pg"><h3 style="background:${bg}">${t}</h3><div class="scroll"><table><tr><th>तारीख</th><th>क्र.</th><th>विवरण</th><th class="n">रक्कम</th></tr>${top?o:''}${L.map(r=>`<tr><td>${r[0]}</td><td>${r[1]?n(r[1]):''}</td><td>${esc(r[2])}${r[4]?`<br><small>${esc(r[4])}</small>`:''}</td><td class="n">${n(r[3])}</td></tr>`).join('')}${top?'':o}</table></div><div class="ft"><span>एकूण</span><span class="n">${rs(tot(L)+x[1])}</span></div></div>`};
+b=`<h2>रोकड बुक, एप्रिल २०२७</h2><p class="s">मंजूर नोंदींमधून आपोआप तयार होते.${w?` ${n(w)} नोंद तपासणीसाठी बाकी आहे.`:''}</p><select class="sel" id="bk" style="max-width:340px" aria-label="कोणाचे रोकड बुक">${opt([[-1,MAIN[0]],...UN.map((x,i)=>[i,x[0]])],u)}</select><div class="book">${pg('जमा','var(--in)',R,['प्रारंभिक शिल्लक',op],1)}${pg('नावे','var(--out)',O,['अखेर शिल्लक',c])}</div>`}
+if(P==='ledger'){const A=E.filter(e=>ap(e)&&!e.tr),C=[...new Set(A.map(e=>e.cat))].sort((a,c)=>a.localeCompare(c,'mr')),k=C.includes(W.l)?W.l:C.includes('भाजीपाला')?'भाजीपाला':'किराणा, धान्य';let t=0;b=`<h2>${esc(k)} खाते</h2><p class="s">रोकड बुकातील नोंद इथे आपोआप येते, पुन्हा लिहावी लागत नाही.</p><select class="sel" id="lg" style="max-width:340px" aria-label="खाते निवडा">${opt(C.map(x=>[x,x]),k)}</select><div class="scroll" style="margin-top:18px"><table><tr><th>तारीख</th><th>विभाग</th><th class="hm">विवरण</th><th class="n">नावे</th><th class="n">जमा</th><th class="n">बाकी</th></tr>${A.filter(e=>e.cat===k).map(e=>{t+=e.io==='o'?e.amt:-e.amt;return `<tr><td>${e.d}</td><td>${chip(e.u)}</td><td class="hm">${esc(e.note)||'–'}</td><td class="n">${e.io==='o'?n(e.amt):''}</td><td class="n">${e.io==='i'?n(e.amt):''}</td><td class="n">${n(Math.abs(t))} ${t>=0?'नावे':'जमा'}</td></tr>`}).join('')}</table></div>`}
+if(P==='users')b=`<h2>कोणाला काय दिसते, काय करता येते</h2><p class="s">स्वतः केलेली नोंद कोणीही स्वतः मंजूर करू शकत नाही.</p><div class="scroll"><table><tr><th>काम</th>${Object.values(ROLE).map(x=>`<th>${x[0]}</th>`).join('')}</tr>${[['स्वतःच्या विभागाची नोंद','1000'],['सर्व विभाग पाहणे','0111'],['विभागाची बिले तपासणे','0100'],['कार्यालयाची नोंद, अनामत देणे','0100'],['कार्यालयाच्या नोंदीला मंजुरी','0010'],['रोकड बुक, लेजर पाहणे','0111'],['वापरकर्ते जोडणे किंवा बंद करणे','0010']].map(m=>`<tr><td><b>${m[0]}</b></td>${[...m[1]].map((x,i)=>`<td>${+x?`<span class="ic" style="--c:${Object.values(ROLE)[i][2]};width:34px;height:34px" role="img" aria-label="हो">${ic('tick')}</span>`:''}</td>`).join('')}</tr>`).join('')}</table></div>`;
+const q=queue().length;return `<div class="of" style="--c:${r[2]}"><div class="sd"><h3>आश्रम हिशोब</h3><p>${r[0]}</p><nav>${MENU[S.role].map(k=>`<button data-a="page" data-v="${k}" class="${P===k?'on':''}">${ic(PG[k][0])}${k==='check'&&S.role==='admin'?'मंजुरी द्या':PG[k][1]}${k==='check'&&q?`<em>${n(q)}</em>`:''}</button>`).join('')}</nav></div><div class="mn">${b}</div></div>`}
+
+const draw=(top,pop)=>{if(top&&!pop)try{history[history.state?'pushState':'replaceState']({...S},'')}catch(e){}app.innerHTML=!S.role?start():S.role==='unit'?phone():office();if(top){scrollTo(0,0);const o=app.querySelector('.sd .on');if(o)o.parentNode.scrollLeft=o.offsetLeft-20}};
+const go=p=>{S.page=p;draw(1)},keep=()=>{const i=document.getElementById('note');if(i)W.note=i.value};
+const ACT={
+async install(){if(!ask)return document.getElementById('how').showModal();const a=ask;ask=null;a.prompt();await a.userChoice},close(){document.getElementById('how').close()},
+home(){S.role=null;W={};draw(1)},role(v){S.role=v;W={pin:''};go(v==='unit'?'pin':'dash')},page(v){W={};go(v)},tab(v){W={};go(v)},
+uhome(){W={};go('home')},tocat(){go('cat')},toamt(){keep();go('amt')},
+toacc(){const q=W.id;S.role='acc';W={q};go('check')},
+key(v){const p=S.page==='pin',k=p?'pin':'amt';let s=W[k]||'';s=v==='x'?s.slice(0,-1):s+v;if(p){if(W.pin.length===4)return;W.pin=s.slice(0,4);draw();if(W.pin.length===4)setTimeout(()=>{if(S.page==='pin')ACT.uhome()},220)}else{W.amt=s.replace(/^0+/,'').slice(0,7);draw()}},
+new(v){W={io:v,amt:'',note:''};go('cat')},cat(v){W.cat=(W.io==='o'?OUT:INN)[v][1];go('amt')},
+amtok(){const r=bal(S.u);if(W.io==='o'&&+W.amt>r)return toast(`तुमच्याकडे ${rs(r)} शिल्लक आहे. रक्कम पुन्हा पाहा.`);go('photo')},
+save(){keep();let e=E.find(x=>x.id===W.fix);const x={cat:W.cat,amt:+W.amt,note:W.note,img:W.img,nob:!W.img};if(e)Object.assign(e,x,{st:'p',why:''});else e=add(S.u,W.io,W.cat,+W.amt,W.note,TODAY,'p',x);W.v=e.v;W.id=e.id;go('done')},
+recv(v){T.find(t=>t.id==v).ok=1;draw();toast('पैसे शिल्लकीत जमा झाले')},
+fix(v){const e=E.find(x=>x.id==v);W={fix:e.id,io:e.io,cat:e.cat,amt:String(e.amt),note:e.note,img:e.img};go('photo')},
+pickq(v){W={q:+v};draw()},ret(){const q=queue();W.q=W.q&&q.some(e=>e.id==W.q)?W.q:q[0].id;W.ret=1;draw()},
+ok(v){E.find(e=>e.id==v).st='a';W={};draw();toast('मंजूर. रोकड बुकात नोंद आली.')},
+back(v){Object.assign(E.find(e=>e.id==W.q),{st:'r',why:WHY[v]});W={};draw();toast('विभागाकडे परत पाठवली')}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled)ACT[b.dataset.a](b.dataset.v)});
+document.addEventListener('change',e=>{const t=e.target;if(t.id==='file'&&t.files[0]){keep();W.img=URL.createObjectURL(t.files[0]);draw()}if(t.id==='bk'){W.b=+t.value;draw()}if(t.id==='lg'){W.l=t.value;draw()}if(t.id==='io'){W.io=t.value;draw()}});
+document.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target),a=+f.get('amt'),g=e.target.dataset.f==='give',r=bal(-1);if((g||f.get('io')==='o')&&a>r)return toast(`मुख्य कार्यालयात ${rs(r)} शिल्लक आहे.`);
+if(g){give(+f.get('u'),a,TODAY,0);toast('नोंद झाली. विभागाने पैसे मिळाल्याचे सांगायचे आहे.')}else{add(-1,f.get('io'),f.get('cat'),a,[f.get('note'),f.get('mode')].filter(Boolean).join(', '),TODAY,'p',{nob:1});toast('प्रशासकांकडे मंजुरीसाठी पाठवली')}draw()});
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e});
+addEventListener('appinstalled',()=>{toast('ॲप फोनवर आले');if(!S.role)draw()});
+// the phone's back button moves one screen back; a finished or abandoned entry goes to the unit's home
+addEventListener('popstate',e=>{document.getElementById('how').close();if(!e.state)return;S={...e.state};if(S.page==='pin')W={pin:''};else if(S.role!=='unit')W={};else if(['cat','amt','photo','done'].includes(S.page)&&(!W.io||W.id)){W={};S.page='home'}draw(1,1)});
+if(hosted&&'serviceWorker'in navigator&&isSecureContext)navigator.serviceWorker.register('sw.js').catch(()=>{});
+draw(1);
+}
+</script>
+</body>
+</html>
